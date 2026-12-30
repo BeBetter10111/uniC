@@ -1,0 +1,16 @@
+.deps/
+/UniC-project.zip
+antlr-*-complete.jar
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.exe
+*.o
+*.tokens
+*.interp
+demo/demo
+demo/demo.c
+demo/invalid.c
+build/
+*.egg-info/
